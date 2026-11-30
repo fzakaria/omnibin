@@ -36,10 +36,10 @@ every version of each, what it costs to fetch, and what is inside it.
 
 | system          | executables | `name@version` | package versions | store paths |
 | --------------- | ----------- | -------------- | ---------------- | ----------- |
-| `aarch64-linux` | 51,263      | 853,247        | 242,882          | 673,264     |
-| `x86_64-linux`  | 55,383      | 942,609        | 271,574          | 673,264     |
+| `aarch64-linux` | 51,412      | 854,736        | 243,558          | 675,135     |
+| `x86_64-linux`  | 55,531      | 944,302        | 272,279          | 675,135     |
 
-Store paths from 2012-07-05 to 2026-11-21, 68.9 TB unpacked. Commands are nameable from 2017-03-23 on, which is when Hydra started publishing file listings. Built from nixpkgs-multiverse `data-20261128`.
+Store paths from 2012-07-05 to 2026-11-27, 69.2 TB unpacked. Commands are nameable from 2017-03-23 on, which is when Hydra started publishing file listings. Built from nixpkgs-multiverse `data-20261129`.
 <!-- END index-status -->
 
 ## Why
