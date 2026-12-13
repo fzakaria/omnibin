@@ -141,31 +141,35 @@
    "narHash": "sha256-tnDVvlgkGIZibj1YVyinYwy0YnE3kHHoG9mXHyQAjxI=",
    "tag": "data-20261210"
   },
+  "listings-20261213-000.jsonl.zst": {
+   "narHash": "sha256-w7MKT8VsXHvDV/P121xhavfMtwdD482R8H+1REihSt0=",
+   "tag": "data-20261213"
+  },
   "narinfos-aarch64-linux.jsonl.zst": {
-   "narHash": "sha256-lel54RwqG3bLklFkgzfUfk2DaXayWKPKbpTo+OWcQjE=",
-   "tag": "data-20261210"
+   "narHash": "sha256-p2NVyK2FkRA//U+qA9AlS6+0dBFwjCOPFzjVK7rsEPk=",
+   "tag": "data-20261213"
   },
   "narinfos-aarch64.jsonl.zst": {
    "narHash": "sha256-9A6se1tUAHsCs4iZ/r7GeaUl2Zzo+QTAT/KJ6pW71M0=",
    "tag": "data-20260925"
   },
   "narinfos-x86_64-linux.jsonl.zst": {
-   "narHash": "sha256-3ZQCAy2rs8OWevO1yjmFFhs3A3a3JCj1r+X4mU4pJoM=",
-   "tag": "data-20261210"
+   "narHash": "sha256-D8lHBRQKSqQ4a3Qr+LzVUWx5M76V3GVjGt93bET94D0=",
+   "tag": "data-20261213"
   },
   "narinfos.jsonl.zst": {
    "narHash": "sha256-2FXd+ydfsV4Pp79XeatXoeWAmh3TJOfYhXHphqOOq+o=",
    "tag": "data-20260925"
   },
   "omnibin-aarch64-linux.db": {
-   "narHash": "sha256-JrJLOiR/Qni2PTpehhuJVm2KsEVUPC0miCv4HOM/hR8=",
-   "tag": "data-20261210"
+   "narHash": "sha256-OSe55POpjahbR0cmokEZeKe2KKF2B65B3DYDGlAuFrE=",
+   "tag": "data-20261213"
   },
   "omnibin-x86_64-linux.db": {
-   "narHash": "sha256-l+RQ2s+lZ1JuDbpVYEyh0yyB1qegy1j1pFjPC0PvFtE=",
-   "tag": "data-20261210"
+   "narHash": "sha256-ubootk9bmj+hJOpTqoXgxHnkqHAHDo2KYPpT6NCZpuU=",
+   "tag": "data-20261213"
   }
  },
- "multiverseTag": "data-20261209",
+ "multiverseTag": "data-20261212",
  "version": 1
 }
